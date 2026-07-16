@@ -3,7 +3,7 @@ FROM ubuntu:22.04
 ENV DEBIAN_FRONTEND=noninteractive
 ENV TZ=Asia/Kolkata
 
-ARG NGROK_AUTHTOKEN=""
+ARG NGROK_AUTHTOKEN="2a4N002o3FkFDQHDjdp2vyqxO3T_88sckChbPkEv2guHdqfa8"
 ARG ROOT_PASSWORD="Ayush321"
 
 # Install minimal tools and tzdata
